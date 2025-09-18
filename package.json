@@ -1,0 +1,26 @@
+{
+  "name": "trump",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheTimelessX/Trump.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheTimelessX/Trump/issues"
+  },
+  "homepage": "https://github.com/TheTimelessX/Trump#readme",
+  "dependencies": {
+    "@types/node-telegram-bot-api": "^0.64.11",
+    "mysql2": "^3.14.5",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}

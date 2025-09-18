@@ -1,0 +1,19 @@
+--- database ---
+
+joinUnited - 10 limit members
+reownUnited - add owner to other_countries and remove from owner - remove the chosen one from other_countries and add to country_owner
+
+buy - market for selling weapon things
+
+transform equipments between countries ✅
+transform equipments between uniteds - only owner of united could
+
+transform equipments between countries and uniteds ✅
+transform equipments between uniteds and countries - only owner of united could
+
+create method called `damage`
+create method called `repair`
+create method called `repairUnited`
+create method called `peace` - between both countries and uniteds - only when the sides were in fight against each other
+create method called `fight` - between both countries and uniteds - only owner of united could
+
